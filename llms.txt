@@ -1,0 +1,21 @@
+# Beautify BigCommerce Theme Documentation
+
+> Beautify is a BigCommerce theme by PapaThemes. This theme is developed and supported by Papathemes
+
+Official documentation by PapaThemes. Product page: https://papathemes.com/beautify-bigcommerce-theme/
+
+## Documentation
+
+- [Beautify Theme User Guide](https://bc-beautify-docs.papathemes.com/): This theme is developed and supported by Papathemes
+- [Release Notes](https://bc-beautify-docs.papathemes.com/changelog.html): ## 1.3.0 (12-09-2022)
+- Add alert colors to theme settings
+- Update to Supermarket 6.2.0.
+- [FAQs](https://bc-beautify-docs.papathemes.com/faqs.html): Go to Storefront > Script Manager, click Create a Script, choose:
+- [Support](https://bc-beautify-docs.papathemes.com/support.html): If you have any problem, don't hesistate to contact us via email contact@papathemes.com.
+- [Update Guide](https://bc-beautify-docs.papathemes.com/update.html): Log into your admin panel, go to Storefront > My Themes > click Update Available button appears on the theme thumbnail.
+- [Usage Guide](https://bc-beautify-docs.papathemes.com/usage.html): To set up the theme exactly like our demo stores, you may need to install the our free app PapaThemes Widgets. This app provides additional widgets to build the content in Page Builder visually withou
+
+## Optional
+
+- [PapaThemes](https://papathemes.com/): BigCommerce and nopCommerce themes, apps and customization services
+- [Contact PapaThemes](https://papathemes.com/contact-us/)
